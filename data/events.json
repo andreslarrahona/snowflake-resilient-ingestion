@@ -1,0 +1,500 @@
+{"id":1,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":101,"email":"u101@ex.com"},"product_id":15,"quantity":1}
+{"id":2,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":102,"email":"u102@ex.com"},"product_id":44,"quantity":2}
+{"id":3,"price":5.0,"timestamp":"2023-11-05","userId":103,"email":"u103@ex.com","product_id":112,"quantity":5}
+{"id":4,"price":150.75,"timestamp":"2023-12-10","userId":104,"email":"u104@ex.com","product_id":8,"quantity":1}
+{"id":5,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":105},"product_id":77,"quantity":3}
+{"id":6,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":7,"price":"42.5","timestamp":1710498600,"user":{"id":106,"email":"u106@ex.com"},"product_id":50,"quantity":2}
+{"id":8,"price":"19.99","timestamp":1698840000,"userId":107,"email":"u107@ex.com","product_id":66,"quantity":1}
+{"id":9,"price":"5.0","timestamp":"not-a-date","user":{"id":108,"email":"u108@ex.com"},"product_id":199,"quantity":4}
+{"id":10,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":11,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":109,"email":"u109@ex.com"},"product_id":22,"quantity":7}
+{"id":12,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":110,"email":"u110@ex.com","product_id":15,"quantity":1}
+{"id":13,"price":"NaN","timestamp":"2023-08-14","user":{"id":111},"product_id":99,"quantity":2}
+{"id":14,"price":"NaN","timestamp":"2023-09-01","user":{"id":112},"product_id":4,"quantity":1}
+{"id":15,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":113,"email":"u113@ex.com"},"product_id":88,"quantity":5}
+{"id":16,"price":"","timestamp":"12/25/2023 18:30:00","userId":114,"email":"u114@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":115},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":116,"email":"u116@ex.com","product_id":55,"quantity":2}
+{"id":19,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":117,"email":"u117@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":20,"status":"incomplete"}
+{"id":21,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":121,"email":"u121@ex.com"},"product_id":15,"quantity":1}
+{"id":22,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":122,"email":"u122@ex.com"},"product_id":44,"quantity":2}
+{"id":23,"price":5.0,"timestamp":"2023-11-05","userId":123,"email":"u123@ex.com","product_id":112,"quantity":5}
+{"id":24,"price":150.75,"timestamp":"2023-12-10","userId":124,"email":"u124@ex.com","product_id":8,"quantity":1}
+{"id":25,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":125},"product_id":77,"quantity":3}
+{"id":26,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":27,"price":"42.5","timestamp":1710498600,"user":{"id":126,"email":"u126@ex.com"},"product_id":50,"quantity":2}
+{"id":28,"price":"19.99","timestamp":1698840000,"userId":127,"email":"u127@ex.com","product_id":66,"quantity":1}
+{"id":29,"price":"5.0","timestamp":"not-a-date","user":{"id":128,"email":"u128@ex.com"},"product_id":199,"quantity":4}
+{"id":30,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":31,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":129,"email":"u129@ex.com"},"product_id":22,"quantity":7}
+{"id":32,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":130,"email":"u130@ex.com","product_id":15,"quantity":1}
+{"id":33,"price":"NaN","timestamp":"2023-08-14","user":{"id":131},"product_id":99,"quantity":2}
+{"id":34,"price":"NaN","timestamp":"2023-09-01","user":{"id":132},"product_id":4,"quantity":1}
+{"id":35,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":133,"email":"u133@ex.com"},"product_id":88,"quantity":5}
+{"id":36,"price":"","timestamp":"12/25/2023 18:30:00","userId":134,"email":"u134@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":135},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":136,"email":"u136@ex.com","product_id":55,"quantity":2}
+{"id":39,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":137,"email":"u137@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":40,"status":"incomplete"}
+{"id":41,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":141,"email":"u141@ex.com"},"product_id":15,"quantity":1}
+{"id":42,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":142,"email":"u142@ex.com"},"product_id":44,"quantity":2}
+{"id":43,"price":5.0,"timestamp":"2023-11-05","userId":143,"email":"u143@ex.com","product_id":112,"quantity":5}
+{"id":44,"price":150.75,"timestamp":"2023-12-10","userId":144,"email":"u144@ex.com","product_id":8,"quantity":1}
+{"id":45,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":145},"product_id":77,"quantity":3}
+{"id":46,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":47,"price":"42.5","timestamp":1710498600,"user":{"id":146,"email":"u146@ex.com"},"product_id":50,"quantity":2}
+{"id":48,"price":"19.99","timestamp":1698840000,"userId":147,"email":"u147@ex.com","product_id":66,"quantity":1}
+{"id":49,"price":"5.0","timestamp":"not-a-date","user":{"id":148,"email":"u148@ex.com"},"product_id":199,"quantity":4}
+{"id":50,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":51,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":149,"email":"u149@ex.com"},"product_id":22,"quantity":7}
+{"id":52,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":150,"email":"u150@ex.com","product_id":15,"quantity":1}
+{"id":53,"price":"NaN","timestamp":"2023-08-14","user":{"id":151},"product_id":99,"quantity":2}
+{"id":54,"price":"NaN","timestamp":"2023-09-01","user":{"id":152},"product_id":4,"quantity":1}
+{"id":55,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":153,"email":"u153@ex.com"},"product_id":88,"quantity":5}
+{"id":56,"price":"","timestamp":"12/25/2023 18:30:00","userId":154,"email":"u154@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":155},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":156,"email":"u156@ex.com","product_id":55,"quantity":2}
+{"id":59,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":157,"email":"u157@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":60,"status":"incomplete"}
+{"id":61,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":161,"email":"u161@ex.com"},"product_id":15,"quantity":1}
+{"id":62,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":162,"email":"u162@ex.com"},"product_id":44,"quantity":2}
+{"id":63,"price":5.0,"timestamp":"2023-11-05","userId":163,"email":"u163@ex.com","product_id":112,"quantity":5}
+{"id":64,"price":150.75,"timestamp":"2023-12-10","userId":164,"email":"u164@ex.com","product_id":8,"quantity":1}
+{"id":65,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":165},"product_id":77,"quantity":3}
+{"id":66,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":67,"price":"42.5","timestamp":1710498600,"user":{"id":166,"email":"u166@ex.com"},"product_id":50,"quantity":2}
+{"id":68,"price":"19.99","timestamp":1698840000,"userId":167,"email":"u167@ex.com","product_id":66,"quantity":1}
+{"id":69,"price":"5.0","timestamp":"not-a-date","user":{"id":168,"email":"u168@ex.com"},"product_id":199,"quantity":4}
+{"id":70,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":71,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":169,"email":"u169@ex.com"},"product_id":22,"quantity":7}
+{"id":72,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":170,"email":"u170@ex.com","product_id":15,"quantity":1}
+{"id":73,"price":"NaN","timestamp":"2023-08-14","user":{"id":171},"product_id":99,"quantity":2}
+{"id":74,"price":"NaN","timestamp":"2023-09-01","user":{"id":172},"product_id":4,"quantity":1}
+{"id":75,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":173,"email":"u173@ex.com"},"product_id":88,"quantity":5}
+{"id":76,"price":"","timestamp":"12/25/2023 18:30:00","userId":174,"email":"u174@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":175},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":176,"email":"u176@ex.com","product_id":55,"quantity":2}
+{"id":79,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":177,"email":"u177@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":80,"status":"incomplete"}
+{"id":81,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":181,"email":"u181@ex.com"},"product_id":15,"quantity":1}
+{"id":82,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":182,"email":"u182@ex.com"},"product_id":44,"quantity":2}
+{"id":83,"price":5.0,"timestamp":"2023-11-05","userId":183,"email":"u183@ex.com","product_id":112,"quantity":5}
+{"id":84,"price":150.75,"timestamp":"2023-12-10","userId":184,"email":"u184@ex.com","product_id":8,"quantity":1}
+{"id":85,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":185},"product_id":77,"quantity":3}
+{"id":86,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":87,"price":"42.5","timestamp":1710498600,"user":{"id":186,"email":"u186@ex.com"},"product_id":50,"quantity":2}
+{"id":88,"price":"19.99","timestamp":1698840000,"userId":187,"email":"u187@ex.com","product_id":66,"quantity":1}
+{"id":89,"price":"5.0","timestamp":"not-a-date","user":{"id":188,"email":"u188@ex.com"},"product_id":199,"quantity":4}
+{"id":90,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":91,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":189,"email":"u189@ex.com"},"product_id":22,"quantity":7}
+{"id":92,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":190,"email":"u190@ex.com","product_id":15,"quantity":1}
+{"id":93,"price":"NaN","timestamp":"2023-08-14","user":{"id":191},"product_id":99,"quantity":2}
+{"id":94,"price":"NaN","timestamp":"2023-09-01","user":{"id":192},"product_id":4,"quantity":1}
+{"id":95,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":193,"email":"u193@ex.com"},"product_id":88,"quantity":5}
+{"id":96,"price":"","timestamp":"12/25/2023 18:30:00","userId":194,"email":"u194@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":195},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":196,"email":"u196@ex.com","product_id":55,"quantity":2}
+{"id":99,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":197,"email":"u197@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":100,"status":"incomplete"}
+{"id":101,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":201,"email":"u201@ex.com"},"product_id":15,"quantity":1}
+{"id":102,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":202,"email":"u202@ex.com"},"product_id":44,"quantity":2}
+{"id":103,"price":5.0,"timestamp":"2023-11-05","userId":203,"email":"u203@ex.com","product_id":112,"quantity":5}
+{"id":104,"price":150.75,"timestamp":"2023-12-10","userId":204,"email":"u204@ex.com","product_id":8,"quantity":1}
+{"id":105,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":205},"product_id":77,"quantity":3}
+{"id":106,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":107,"price":"42.5","timestamp":1710498600,"user":{"id":206,"email":"u206@ex.com"},"product_id":50,"quantity":2}
+{"id":108,"price":"19.99","timestamp":1698840000,"userId":207,"email":"u207@ex.com","product_id":66,"quantity":1}
+{"id":109,"price":"5.0","timestamp":"not-a-date","user":{"id":208,"email":"u208@ex.com"},"product_id":199,"quantity":4}
+{"id":110,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":111,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":209,"email":"u209@ex.com"},"product_id":22,"quantity":7}
+{"id":112,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":210,"email":"u210@ex.com","product_id":15,"quantity":1}
+{"id":113,"price":"NaN","timestamp":"2023-08-14","user":{"id":211},"product_id":99,"quantity":2}
+{"id":114,"price":"NaN","timestamp":"2023-09-01","user":{"id":212},"product_id":4,"quantity":1}
+{"id":115,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":213,"email":"u213@ex.com"},"product_id":88,"quantity":5}
+{"id":116,"price":"","timestamp":"12/25/2023 18:30:00","userId":214,"email":"u214@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":215},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":216,"email":"u216@ex.com","product_id":55,"quantity":2}
+{"id":119,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":217,"email":"u217@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":120,"status":"incomplete"}
+{"id":121,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":221,"email":"u221@ex.com"},"product_id":15,"quantity":1}
+{"id":122,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":222,"email":"u222@ex.com"},"product_id":44,"quantity":2}
+{"id":123,"price":5.0,"timestamp":"2023-11-05","userId":223,"email":"u223@ex.com","product_id":112,"quantity":5}
+{"id":124,"price":150.75,"timestamp":"2023-12-10","userId":224,"email":"u224@ex.com","product_id":8,"quantity":1}
+{"id":125,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":225},"product_id":77,"quantity":3}
+{"id":126,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":127,"price":"42.5","timestamp":1710498600,"user":{"id":226,"email":"u226@ex.com"},"product_id":50,"quantity":2}
+{"id":128,"price":"19.99","timestamp":1698840000,"userId":227,"email":"u227@ex.com","product_id":66,"quantity":1}
+{"id":129,"price":"5.0","timestamp":"not-a-date","user":{"id":228,"email":"u228@ex.com"},"product_id":199,"quantity":4}
+{"id":130,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":131,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":229,"email":"u229@ex.com"},"product_id":22,"quantity":7}
+{"id":132,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":230,"email":"u230@ex.com","product_id":15,"quantity":1}
+{"id":133,"price":"NaN","timestamp":"2023-08-14","user":{"id":231},"product_id":99,"quantity":2}
+{"id":134,"price":"NaN","timestamp":"2023-09-01","user":{"id":232},"product_id":4,"quantity":1}
+{"id":135,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":233,"email":"u233@ex.com"},"product_id":88,"quantity":5}
+{"id":136,"price":"","timestamp":"12/25/2023 18:30:00","userId":234,"email":"u234@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":235},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":236,"email":"u236@ex.com","product_id":55,"quantity":2}
+{"id":139,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":237,"email":"u237@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":140,"status":"incomplete"}
+{"id":141,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":241,"email":"u241@ex.com"},"product_id":15,"quantity":1}
+{"id":142,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":242,"email":"u242@ex.com"},"product_id":44,"quantity":2}
+{"id":143,"price":5.0,"timestamp":"2023-11-05","userId":243,"email":"u243@ex.com","product_id":112,"quantity":5}
+{"id":144,"price":150.75,"timestamp":"2023-12-10","userId":244,"email":"u244@ex.com","product_id":8,"quantity":1}
+{"id":145,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":245},"product_id":77,"quantity":3}
+{"id":146,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":147,"price":"42.5","timestamp":1710498600,"user":{"id":246,"email":"u246@ex.com"},"product_id":50,"quantity":2}
+{"id":148,"price":"19.99","timestamp":1698840000,"userId":247,"email":"u247@ex.com","product_id":66,"quantity":1}
+{"id":149,"price":"5.0","timestamp":"not-a-date","user":{"id":248,"email":"u248@ex.com"},"product_id":199,"quantity":4}
+{"id":150,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":151,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":249,"email":"u249@ex.com"},"product_id":22,"quantity":7}
+{"id":152,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":250,"email":"u250@ex.com","product_id":15,"quantity":1}
+{"id":153,"price":"NaN","timestamp":"2023-08-14","user":{"id":251},"product_id":99,"quantity":2}
+{"id":154,"price":"NaN","timestamp":"2023-09-01","user":{"id":252},"product_id":4,"quantity":1}
+{"id":155,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":253,"email":"u253@ex.com"},"product_id":88,"quantity":5}
+{"id":156,"price":"","timestamp":"12/25/2023 18:30:00","userId":254,"email":"u254@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":255},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":256,"email":"u256@ex.com","product_id":55,"quantity":2}
+{"id":159,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":257,"email":"u257@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":160,"status":"incomplete"}
+{"id":161,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":261,"email":"u261@ex.com"},"product_id":15,"quantity":1}
+{"id":162,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":262,"email":"u262@ex.com"},"product_id":44,"quantity":2}
+{"id":163,"price":5.0,"timestamp":"2023-11-05","userId":263,"email":"u263@ex.com","product_id":112,"quantity":5}
+{"id":164,"price":150.75,"timestamp":"2023-12-10","userId":264,"email":"u264@ex.com","product_id":8,"quantity":1}
+{"id":165,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":265},"product_id":77,"quantity":3}
+{"id":166,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":167,"price":"42.5","timestamp":1710498600,"user":{"id":266,"email":"u266@ex.com"},"product_id":50,"quantity":2}
+{"id":168,"price":"19.99","timestamp":1698840000,"userId":267,"email":"u267@ex.com","product_id":66,"quantity":1}
+{"id":169,"price":"5.0","timestamp":"not-a-date","user":{"id":268,"email":"u268@ex.com"},"product_id":199,"quantity":4}
+{"id":170,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":171,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":269,"email":"u269@ex.com"},"product_id":22,"quantity":7}
+{"id":172,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":270,"email":"u270@ex.com","product_id":15,"quantity":1}
+{"id":173,"price":"NaN","timestamp":"2023-08-14","user":{"id":271},"product_id":99,"quantity":2}
+{"id":174,"price":"NaN","timestamp":"2023-09-01","user":{"id":272},"product_id":4,"quantity":1}
+{"id":175,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":273,"email":"u273@ex.com"},"product_id":88,"quantity":5}
+{"id":176,"price":"","timestamp":"12/25/2023 18:30:00","userId":274,"email":"u274@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":275},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":276,"email":"u276@ex.com","product_id":55,"quantity":2}
+{"id":179,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":277,"email":"u277@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":180,"status":"incomplete"}
+{"id":181,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":281,"email":"u281@ex.com"},"product_id":15,"quantity":1}
+{"id":182,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":282,"email":"u282@ex.com"},"product_id":44,"quantity":2}
+{"id":183,"price":5.0,"timestamp":"2023-11-05","userId":283,"email":"u283@ex.com","product_id":112,"quantity":5}
+{"id":184,"price":150.75,"timestamp":"2023-12-10","userId":284,"email":"u284@ex.com","product_id":8,"quantity":1}
+{"id":185,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":285},"product_id":77,"quantity":3}
+{"id":186,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":187,"price":"42.5","timestamp":1710498600,"user":{"id":286,"email":"u286@ex.com"},"product_id":50,"quantity":2}
+{"id":188,"price":"19.99","timestamp":1698840000,"userId":287,"email":"u287@ex.com","product_id":66,"quantity":1}
+{"id":189,"price":"5.0","timestamp":"not-a-date","user":{"id":288,"email":"u288@ex.com"},"product_id":199,"quantity":4}
+{"id":190,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":191,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":289,"email":"u289@ex.com"},"product_id":22,"quantity":7}
+{"id":192,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":290,"email":"u290@ex.com","product_id":15,"quantity":1}
+{"id":193,"price":"NaN","timestamp":"2023-08-14","user":{"id":291},"product_id":99,"quantity":2}
+{"id":194,"price":"NaN","timestamp":"2023-09-01","user":{"id":292},"product_id":4,"quantity":1}
+{"id":195,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":293,"email":"u293@ex.com"},"product_id":88,"quantity":5}
+{"id":196,"price":"","timestamp":"12/25/2023 18:30:00","userId":294,"email":"u294@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":295},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":296,"email":"u296@ex.com","product_id":55,"quantity":2}
+{"id":199,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":297,"email":"u297@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":200,"status":"incomplete"}
+{"id":201,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":301,"email":"u301@ex.com"},"product_id":15,"quantity":1}
+{"id":202,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":302,"email":"u302@ex.com"},"product_id":44,"quantity":2}
+{"id":203,"price":5.0,"timestamp":"2023-11-05","userId":303,"email":"u303@ex.com","product_id":112,"quantity":5}
+{"id":204,"price":150.75,"timestamp":"2023-12-10","userId":304,"email":"u304@ex.com","product_id":8,"quantity":1}
+{"id":205,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":305},"product_id":77,"quantity":3}
+{"id":206,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":207,"price":"42.5","timestamp":1710498600,"user":{"id":306,"email":"u306@ex.com"},"product_id":50,"quantity":2}
+{"id":208,"price":"19.99","timestamp":1698840000,"userId":307,"email":"u307@ex.com","product_id":66,"quantity":1}
+{"id":209,"price":"5.0","timestamp":"not-a-date","user":{"id":308,"email":"u308@ex.com"},"product_id":199,"quantity":4}
+{"id":210,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":211,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":309,"email":"u309@ex.com"},"product_id":22,"quantity":7}
+{"id":212,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":310,"email":"u310@ex.com","product_id":15,"quantity":1}
+{"id":213,"price":"NaN","timestamp":"2023-08-14","user":{"id":311},"product_id":99,"quantity":2}
+{"id":214,"price":"NaN","timestamp":"2023-09-01","user":{"id":312},"product_id":4,"quantity":1}
+{"id":215,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":313,"email":"u313@ex.com"},"product_id":88,"quantity":5}
+{"id":216,"price":"","timestamp":"12/25/2023 18:30:00","userId":314,"email":"u314@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":315},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":316,"email":"u316@ex.com","product_id":55,"quantity":2}
+{"id":219,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":317,"email":"u317@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":220,"status":"incomplete"}
+{"id":221,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":321,"email":"u321@ex.com"},"product_id":15,"quantity":1}
+{"id":222,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":322,"email":"u322@ex.com"},"product_id":44,"quantity":2}
+{"id":223,"price":5.0,"timestamp":"2023-11-05","userId":323,"email":"u323@ex.com","product_id":112,"quantity":5}
+{"id":224,"price":150.75,"timestamp":"2023-12-10","userId":324,"email":"u324@ex.com","product_id":8,"quantity":1}
+{"id":225,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":325},"product_id":77,"quantity":3}
+{"id":226,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":227,"price":"42.5","timestamp":1710498600,"user":{"id":326,"email":"u326@ex.com"},"product_id":50,"quantity":2}
+{"id":228,"price":"19.99","timestamp":1698840000,"userId":327,"email":"u327@ex.com","product_id":66,"quantity":1}
+{"id":229,"price":"5.0","timestamp":"not-a-date","user":{"id":328,"email":"u328@ex.com"},"product_id":199,"quantity":4}
+{"id":230,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":231,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":329,"email":"u329@ex.com"},"product_id":22,"quantity":7}
+{"id":232,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":330,"email":"u330@ex.com","product_id":15,"quantity":1}
+{"id":233,"price":"NaN","timestamp":"2023-08-14","user":{"id":331},"product_id":99,"quantity":2}
+{"id":234,"price":"NaN","timestamp":"2023-09-01","user":{"id":332},"product_id":4,"quantity":1}
+{"id":235,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":333,"email":"u333@ex.com"},"product_id":88,"quantity":5}
+{"id":236,"price":"","timestamp":"12/25/2023 18:30:00","userId":334,"email":"u334@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":335},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":336,"email":"u336@ex.com","product_id":55,"quantity":2}
+{"id":239,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":337,"email":"u337@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":240,"status":"incomplete"}
+{"id":241,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":341,"email":"u341@ex.com"},"product_id":15,"quantity":1}
+{"id":242,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":342,"email":"u342@ex.com"},"product_id":44,"quantity":2}
+{"id":243,"price":5.0,"timestamp":"2023-11-05","userId":343,"email":"u343@ex.com","product_id":112,"quantity":5}
+{"id":244,"price":150.75,"timestamp":"2023-12-10","userId":344,"email":"u344@ex.com","product_id":8,"quantity":1}
+{"id":245,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":345},"product_id":77,"quantity":3}
+{"id":246,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":247,"price":"42.5","timestamp":1710498600,"user":{"id":346,"email":"u346@ex.com"},"product_id":50,"quantity":2}
+{"id":248,"price":"19.99","timestamp":1698840000,"userId":347,"email":"u347@ex.com","product_id":66,"quantity":1}
+{"id":249,"price":"5.0","timestamp":"not-a-date","user":{"id":348,"email":"u348@ex.com"},"product_id":199,"quantity":4}
+{"id":250,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":251,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":349,"email":"u349@ex.com"},"product_id":22,"quantity":7}
+{"id":252,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":350,"email":"u350@ex.com","product_id":15,"quantity":1}
+{"id":253,"price":"NaN","timestamp":"2023-08-14","user":{"id":351},"product_id":99,"quantity":2}
+{"id":254,"price":"NaN","timestamp":"2023-09-01","user":{"id":352},"product_id":4,"quantity":1}
+{"id":255,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":353,"email":"u353@ex.com"},"product_id":88,"quantity":5}
+{"id":256,"price":"","timestamp":"12/25/2023 18:30:00","userId":354,"email":"u354@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":355},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":356,"email":"u356@ex.com","product_id":55,"quantity":2}
+{"id":259,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":357,"email":"u357@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":260,"status":"incomplete"}
+{"id":261,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":361,"email":"u361@ex.com"},"product_id":15,"quantity":1}
+{"id":262,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":362,"email":"u362@ex.com"},"product_id":44,"quantity":2}
+{"id":263,"price":5.0,"timestamp":"2023-11-05","userId":363,"email":"u363@ex.com","product_id":112,"quantity":5}
+{"id":264,"price":150.75,"timestamp":"2023-12-10","userId":364,"email":"u364@ex.com","product_id":8,"quantity":1}
+{"id":265,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":365},"product_id":77,"quantity":3}
+{"id":266,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":267,"price":"42.5","timestamp":1710498600,"user":{"id":366,"email":"u366@ex.com"},"product_id":50,"quantity":2}
+{"id":268,"price":"19.99","timestamp":1698840000,"userId":367,"email":"u367@ex.com","product_id":66,"quantity":1}
+{"id":269,"price":"5.0","timestamp":"not-a-date","user":{"id":368,"email":"u368@ex.com"},"product_id":199,"quantity":4}
+{"id":270,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":271,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":369,"email":"u369@ex.com"},"product_id":22,"quantity":7}
+{"id":272,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":370,"email":"u370@ex.com","product_id":15,"quantity":1}
+{"id":273,"price":"NaN","timestamp":"2023-08-14","user":{"id":371},"product_id":99,"quantity":2}
+{"id":274,"price":"NaN","timestamp":"2023-09-01","user":{"id":372},"product_id":4,"quantity":1}
+{"id":275,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":373,"email":"u373@ex.com"},"product_id":88,"quantity":5}
+{"id":276,"price":"","timestamp":"12/25/2023 18:30:00","userId":374,"email":"u374@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":375},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":376,"email":"u376@ex.com","product_id":55,"quantity":2}
+{"id":279,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":377,"email":"u377@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":280,"status":"incomplete"}
+{"id":281,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":381,"email":"u381@ex.com"},"product_id":15,"quantity":1}
+{"id":282,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":382,"email":"u382@ex.com"},"product_id":44,"quantity":2}
+{"id":283,"price":5.0,"timestamp":"2023-11-05","userId":383,"email":"u383@ex.com","product_id":112,"quantity":5}
+{"id":284,"price":150.75,"timestamp":"2023-12-10","userId":384,"email":"u384@ex.com","product_id":8,"quantity":1}
+{"id":285,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":385},"product_id":77,"quantity":3}
+{"id":286,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":287,"price":"42.5","timestamp":1710498600,"user":{"id":386,"email":"u386@ex.com"},"product_id":50,"quantity":2}
+{"id":288,"price":"19.99","timestamp":1698840000,"userId":387,"email":"u387@ex.com","product_id":66,"quantity":1}
+{"id":289,"price":"5.0","timestamp":"not-a-date","user":{"id":388,"email":"u388@ex.com"},"product_id":199,"quantity":4}
+{"id":290,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":291,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":389,"email":"u389@ex.com"},"product_id":22,"quantity":7}
+{"id":292,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":390,"email":"u390@ex.com","product_id":15,"quantity":1}
+{"id":293,"price":"NaN","timestamp":"2023-08-14","user":{"id":391},"product_id":99,"quantity":2}
+{"id":294,"price":"NaN","timestamp":"2023-09-01","user":{"id":392},"product_id":4,"quantity":1}
+{"id":295,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":393,"email":"u393@ex.com"},"product_id":88,"quantity":5}
+{"id":296,"price":"","timestamp":"12/25/2023 18:30:00","userId":394,"email":"u394@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":395},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":396,"email":"u396@ex.com","product_id":55,"quantity":2}
+{"id":299,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":397,"email":"u397@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":300,"status":"incomplete"}
+{"id":301,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":401,"email":"u401@ex.com"},"product_id":15,"quantity":1}
+{"id":302,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":402,"email":"u402@ex.com"},"product_id":44,"quantity":2}
+{"id":303,"price":5.0,"timestamp":"2023-11-05","userId":403,"email":"u403@ex.com","product_id":112,"quantity":5}
+{"id":304,"price":150.75,"timestamp":"2023-12-10","userId":404,"email":"u404@ex.com","product_id":8,"quantity":1}
+{"id":305,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":405},"product_id":77,"quantity":3}
+{"id":306,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":307,"price":"42.5","timestamp":1710498600,"user":{"id":406,"email":"u406@ex.com"},"product_id":50,"quantity":2}
+{"id":308,"price":"19.99","timestamp":1698840000,"userId":407,"email":"u407@ex.com","product_id":66,"quantity":1}
+{"id":309,"price":"5.0","timestamp":"not-a-date","user":{"id":408,"email":"u408@ex.com"},"product_id":199,"quantity":4}
+{"id":310,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":311,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":409,"email":"u409@ex.com"},"product_id":22,"quantity":7}
+{"id":312,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":410,"email":"u410@ex.com","product_id":15,"quantity":1}
+{"id":313,"price":"NaN","timestamp":"2023-08-14","user":{"id":411},"product_id":99,"quantity":2}
+{"id":314,"price":"NaN","timestamp":"2023-09-01","user":{"id":412},"product_id":4,"quantity":1}
+{"id":315,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":413,"email":"u413@ex.com"},"product_id":88,"quantity":5}
+{"id":316,"price":"","timestamp":"12/25/2023 18:30:00","userId":414,"email":"u414@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":415},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":416,"email":"u416@ex.com","product_id":55,"quantity":2}
+{"id":319,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":417,"email":"u417@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":320,"status":"incomplete"}
+{"id":321,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":421,"email":"u421@ex.com"},"product_id":15,"quantity":1}
+{"id":322,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":422,"email":"u422@ex.com"},"product_id":44,"quantity":2}
+{"id":323,"price":5.0,"timestamp":"2023-11-05","userId":423,"email":"u423@ex.com","product_id":112,"quantity":5}
+{"id":324,"price":150.75,"timestamp":"2023-12-10","userId":424,"email":"u424@ex.com","product_id":8,"quantity":1}
+{"id":325,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":425},"product_id":77,"quantity":3}
+{"id":326,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":327,"price":"42.5","timestamp":1710498600,"user":{"id":426,"email":"u426@ex.com"},"product_id":50,"quantity":2}
+{"id":328,"price":"19.99","timestamp":1698840000,"userId":427,"email":"u427@ex.com","product_id":66,"quantity":1}
+{"id":329,"price":"5.0","timestamp":"not-a-date","user":{"id":428,"email":"u428@ex.com"},"product_id":199,"quantity":4}
+{"id":330,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":331,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":429,"email":"u429@ex.com"},"product_id":22,"quantity":7}
+{"id":332,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":430,"email":"u430@ex.com","product_id":15,"quantity":1}
+{"id":333,"price":"NaN","timestamp":"2023-08-14","user":{"id":431},"product_id":99,"quantity":2}
+{"id":334,"price":"NaN","timestamp":"2023-09-01","user":{"id":432},"product_id":4,"quantity":1}
+{"id":335,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":433,"email":"u433@ex.com"},"product_id":88,"quantity":5}
+{"id":336,"price":"","timestamp":"12/25/2023 18:30:00","userId":434,"email":"u434@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":435},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":436,"email":"u436@ex.com","product_id":55,"quantity":2}
+{"id":339,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":437,"email":"u437@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":340,"status":"incomplete"}
+{"id":341,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":441,"email":"u441@ex.com"},"product_id":15,"quantity":1}
+{"id":342,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":442,"email":"u442@ex.com"},"product_id":44,"quantity":2}
+{"id":343,"price":5.0,"timestamp":"2023-11-05","userId":443,"email":"u443@ex.com","product_id":112,"quantity":5}
+{"id":344,"price":150.75,"timestamp":"2023-12-10","userId":444,"email":"u444@ex.com","product_id":8,"quantity":1}
+{"id":345,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":445},"product_id":77,"quantity":3}
+{"id":346,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":347,"price":"42.5","timestamp":1710498600,"user":{"id":446,"email":"u446@ex.com"},"product_id":50,"quantity":2}
+{"id":348,"price":"19.99","timestamp":1698840000,"userId":447,"email":"u447@ex.com","product_id":66,"quantity":1}
+{"id":349,"price":"5.0","timestamp":"not-a-date","user":{"id":448,"email":"u448@ex.com"},"product_id":199,"quantity":4}
+{"id":350,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":351,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":449,"email":"u449@ex.com"},"product_id":22,"quantity":7}
+{"id":352,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":450,"email":"u450@ex.com","product_id":15,"quantity":1}
+{"id":353,"price":"NaN","timestamp":"2023-08-14","user":{"id":451},"product_id":99,"quantity":2}
+{"id":354,"price":"NaN","timestamp":"2023-09-01","user":{"id":452},"product_id":4,"quantity":1}
+{"id":355,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":453,"email":"u453@ex.com"},"product_id":88,"quantity":5}
+{"id":356,"price":"","timestamp":"12/25/2023 18:30:00","userId":454,"email":"u454@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":455},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":456,"email":"u456@ex.com","product_id":55,"quantity":2}
+{"id":359,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":457,"email":"u457@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":360,"status":"incomplete"}
+{"id":361,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":461,"email":"u461@ex.com"},"product_id":15,"quantity":1}
+{"id":362,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":462,"email":"u462@ex.com"},"product_id":44,"quantity":2}
+{"id":363,"price":5.0,"timestamp":"2023-11-05","userId":463,"email":"u463@ex.com","product_id":112,"quantity":5}
+{"id":364,"price":150.75,"timestamp":"2023-12-10","userId":464,"email":"u464@ex.com","product_id":8,"quantity":1}
+{"id":365,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":465},"product_id":77,"quantity":3}
+{"id":366,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":367,"price":"42.5","timestamp":1710498600,"user":{"id":466,"email":"u466@ex.com"},"product_id":50,"quantity":2}
+{"id":368,"price":"19.99","timestamp":1698840000,"userId":467,"email":"u467@ex.com","product_id":66,"quantity":1}
+{"id":369,"price":"5.0","timestamp":"not-a-date","user":{"id":468,"email":"u468@ex.com"},"product_id":199,"quantity":4}
+{"id":370,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":371,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":469,"email":"u469@ex.com"},"product_id":22,"quantity":7}
+{"id":372,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":470,"email":"u470@ex.com","product_id":15,"quantity":1}
+{"id":373,"price":"NaN","timestamp":"2023-08-14","user":{"id":471},"product_id":99,"quantity":2}
+{"id":374,"price":"NaN","timestamp":"2023-09-01","user":{"id":472},"product_id":4,"quantity":1}
+{"id":375,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":473,"email":"u473@ex.com"},"product_id":88,"quantity":5}
+{"id":376,"price":"","timestamp":"12/25/2023 18:30:00","userId":474,"email":"u474@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":475},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":476,"email":"u476@ex.com","product_id":55,"quantity":2}
+{"id":379,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":477,"email":"u477@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":380,"status":"incomplete"}
+{"id":381,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":481,"email":"u481@ex.com"},"product_id":15,"quantity":1}
+{"id":382,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":482,"email":"u482@ex.com"},"product_id":44,"quantity":2}
+{"id":383,"price":5.0,"timestamp":"2023-11-05","userId":483,"email":"u483@ex.com","product_id":112,"quantity":5}
+{"id":384,"price":150.75,"timestamp":"2023-12-10","userId":484,"email":"u484@ex.com","product_id":8,"quantity":1}
+{"id":385,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":485},"product_id":77,"quantity":3}
+{"id":386,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":387,"price":"42.5","timestamp":1710498600,"user":{"id":486,"email":"u486@ex.com"},"product_id":50,"quantity":2}
+{"id":388,"price":"19.99","timestamp":1698840000,"userId":487,"email":"u487@ex.com","product_id":66,"quantity":1}
+{"id":389,"price":"5.0","timestamp":"not-a-date","user":{"id":488,"email":"u488@ex.com"},"product_id":199,"quantity":4}
+{"id":390,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":391,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":489,"email":"u489@ex.com"},"product_id":22,"quantity":7}
+{"id":392,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":490,"email":"u490@ex.com","product_id":15,"quantity":1}
+{"id":393,"price":"NaN","timestamp":"2023-08-14","user":{"id":491},"product_id":99,"quantity":2}
+{"id":394,"price":"NaN","timestamp":"2023-09-01","user":{"id":492},"product_id":4,"quantity":1}
+{"id":395,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":493,"email":"u493@ex.com"},"product_id":88,"quantity":5}
+{"id":396,"price":"","timestamp":"12/25/2023 18:30:00","userId":494,"email":"u494@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":495},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":496,"email":"u496@ex.com","product_id":55,"quantity":2}
+{"id":399,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":497,"email":"u497@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":400,"status":"incomplete"}
+{"id":401,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":501,"email":"u501@ex.com"},"product_id":15,"quantity":1}
+{"id":402,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":502,"email":"u502@ex.com"},"product_id":44,"quantity":2}
+{"id":403,"price":5.0,"timestamp":"2023-11-05","userId":503,"email":"u503@ex.com","product_id":112,"quantity":5}
+{"id":404,"price":150.75,"timestamp":"2023-12-10","userId":504,"email":"u504@ex.com","product_id":8,"quantity":1}
+{"id":405,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":505},"product_id":77,"quantity":3}
+{"id":406,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":407,"price":"42.5","timestamp":1710498600,"user":{"id":506,"email":"u506@ex.com"},"product_id":50,"quantity":2}
+{"id":408,"price":"19.99","timestamp":1698840000,"userId":507,"email":"u507@ex.com","product_id":66,"quantity":1}
+{"id":409,"price":"5.0","timestamp":"not-a-date","user":{"id":508,"email":"u508@ex.com"},"product_id":199,"quantity":4}
+{"id":410,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":411,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":509,"email":"u509@ex.com"},"product_id":22,"quantity":7}
+{"id":412,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":510,"email":"u510@ex.com","product_id":15,"quantity":1}
+{"id":413,"price":"NaN","timestamp":"2023-08-14","user":{"id":511},"product_id":99,"quantity":2}
+{"id":414,"price":"NaN","timestamp":"2023-09-01","user":{"id":512},"product_id":4,"quantity":1}
+{"id":415,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":513,"email":"u513@ex.com"},"product_id":88,"quantity":5}
+{"id":416,"price":"","timestamp":"12/25/2023 18:30:00","userId":514,"email":"u514@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":515},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":516,"email":"u516@ex.com","product_id":55,"quantity":2}
+{"id":419,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":517,"email":"u517@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":420,"status":"incomplete"}
+{"id":421,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":521,"email":"u521@ex.com"},"product_id":15,"quantity":1}
+{"id":422,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":522,"email":"u522@ex.com"},"product_id":44,"quantity":2}
+{"id":423,"price":5.0,"timestamp":"2023-11-05","userId":523,"email":"u523@ex.com","product_id":112,"quantity":5}
+{"id":424,"price":150.75,"timestamp":"2023-12-10","userId":524,"email":"u524@ex.com","product_id":8,"quantity":1}
+{"id":425,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":525},"product_id":77,"quantity":3}
+{"id":426,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":427,"price":"42.5","timestamp":1710498600,"user":{"id":526,"email":"u526@ex.com"},"product_id":50,"quantity":2}
+{"id":428,"price":"19.99","timestamp":1698840000,"userId":527,"email":"u527@ex.com","product_id":66,"quantity":1}
+{"id":429,"price":"5.0","timestamp":"not-a-date","user":{"id":528,"email":"u528@ex.com"},"product_id":199,"quantity":4}
+{"id":430,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":431,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":529,"email":"u529@ex.com"},"product_id":22,"quantity":7}
+{"id":432,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":530,"email":"u530@ex.com","product_id":15,"quantity":1}
+{"id":433,"price":"NaN","timestamp":"2023-08-14","user":{"id":531},"product_id":99,"quantity":2}
+{"id":434,"price":"NaN","timestamp":"2023-09-01","user":{"id":532},"product_id":4,"quantity":1}
+{"id":435,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":533,"email":"u533@ex.com"},"product_id":88,"quantity":5}
+{"id":436,"price":"","timestamp":"12/25/2023 18:30:00","userId":534,"email":"u534@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":535},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":536,"email":"u536@ex.com","product_id":55,"quantity":2}
+{"id":439,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":537,"email":"u537@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":440,"status":"incomplete"}
+{"id":441,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":541,"email":"u541@ex.com"},"product_id":15,"quantity":1}
+{"id":442,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":542,"email":"u542@ex.com"},"product_id":44,"quantity":2}
+{"id":443,"price":5.0,"timestamp":"2023-11-05","userId":543,"email":"u543@ex.com","product_id":112,"quantity":5}
+{"id":444,"price":150.75,"timestamp":"2023-12-10","userId":544,"email":"u544@ex.com","product_id":8,"quantity":1}
+{"id":445,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":545},"product_id":77,"quantity":3}
+{"id":446,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":447,"price":"42.5","timestamp":1710498600,"user":{"id":546,"email":"u546@ex.com"},"product_id":50,"quantity":2}
+{"id":448,"price":"19.99","timestamp":1698840000,"userId":547,"email":"u547@ex.com","product_id":66,"quantity":1}
+{"id":449,"price":"5.0","timestamp":"not-a-date","user":{"id":548,"email":"u548@ex.com"},"product_id":199,"quantity":4}
+{"id":450,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":451,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":549,"email":"u549@ex.com"},"product_id":22,"quantity":7}
+{"id":452,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":550,"email":"u550@ex.com","product_id":15,"quantity":1}
+{"id":453,"price":"NaN","timestamp":"2023-08-14","user":{"id":551},"product_id":99,"quantity":2}
+{"id":454,"price":"NaN","timestamp":"2023-09-01","user":{"id":552},"product_id":4,"quantity":1}
+{"id":455,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":553,"email":"u553@ex.com"},"product_id":88,"quantity":5}
+{"id":456,"price":"","timestamp":"12/25/2023 18:30:00","userId":554,"email":"u554@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":555},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":556,"email":"u556@ex.com","product_id":55,"quantity":2}
+{"id":459,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":557,"email":"u557@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":460,"status":"incomplete"}
+{"id":461,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":561,"email":"u561@ex.com"},"product_id":15,"quantity":1}
+{"id":462,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":562,"email":"u562@ex.com"},"product_id":44,"quantity":2}
+{"id":463,"price":5.0,"timestamp":"2023-11-05","userId":563,"email":"u563@ex.com","product_id":112,"quantity":5}
+{"id":464,"price":150.75,"timestamp":"2023-12-10","userId":564,"email":"u564@ex.com","product_id":8,"quantity":1}
+{"id":465,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":565},"product_id":77,"quantity":3}
+{"id":466,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":467,"price":"42.5","timestamp":1710498600,"user":{"id":566,"email":"u566@ex.com"},"product_id":50,"quantity":2}
+{"id":468,"price":"19.99","timestamp":1698840000,"userId":567,"email":"u567@ex.com","product_id":66,"quantity":1}
+{"id":469,"price":"5.0","timestamp":"not-a-date","user":{"id":568,"email":"u568@ex.com"},"product_id":199,"quantity":4}
+{"id":470,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":471,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":569,"email":"u569@ex.com"},"product_id":22,"quantity":7}
+{"id":472,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":570,"email":"u570@ex.com","product_id":15,"quantity":1}
+{"id":473,"price":"NaN","timestamp":"2023-08-14","user":{"id":571},"product_id":99,"quantity":2}
+{"id":474,"price":"NaN","timestamp":"2023-09-01","user":{"id":572},"product_id":4,"quantity":1}
+{"id":475,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":573,"email":"u573@ex.com"},"product_id":88,"quantity":5}
+{"id":476,"price":"","timestamp":"12/25/2023 18:30:00","userId":574,"email":"u574@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":575},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":576,"email":"u576@ex.com","product_id":55,"quantity":2}
+{"id":479,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":577,"email":"u577@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":480,"status":"incomplete"}
+{"id":481,"price":42.5,"timestamp":"2024-03-15T10:30Z","user":{"id":581,"email":"u581@ex.com"},"product_id":15,"quantity":1}
+{"id":482,"price":19.99,"timestamp":"2024-01-22T08:15Z","user":{"id":582,"email":"u582@ex.com"},"product_id":44,"quantity":2}
+{"id":483,"price":5.0,"timestamp":"2023-11-05","userId":583,"email":"u583@ex.com","product_id":112,"quantity":5}
+{"id":484,"price":150.75,"timestamp":"2023-12-10","userId":584,"email":"u584@ex.com","product_id":8,"quantity":1}
+{"id":485,"price":99.0,"timestamp":"03/15/2024 10:30:00","user":{"id":585},"product_id":77,"quantity":3}
+{"id":486,"price":88.5,"timestamp":"04/20/2023 14:45:00","product_id":200,"quantity":10}
+{"id":487,"price":"42.5","timestamp":1710498600,"user":{"id":586,"email":"u586@ex.com"},"product_id":50,"quantity":2}
+{"id":488,"price":"19.99","timestamp":1698840000,"userId":587,"email":"u587@ex.com","product_id":66,"quantity":1}
+{"id":489,"price":"5.0","timestamp":"not-a-date","user":{"id":588,"email":"u588@ex.com"},"product_id":199,"quantity":4}
+{"id":490,"price":"150.75","timestamp":"invalid-time","product_id":33,"quantity":1}
+{"id":491,"price":"99.0","timestamp":"2024-02-18T12:00Z","user":{"id":589,"email":"u589@ex.com"},"product_id":22,"quantity":7}
+{"id":492,"price":"NaN","timestamp":"2024-03-01T09:00Z","userId":590,"email":"u590@ex.com","product_id":15,"quantity":1}
+{"id":493,"price":"NaN","timestamp":"2023-08-14","user":{"id":591},"product_id":99,"quantity":2}
+{"id":494,"price":"NaN","timestamp":"2023-09-01","user":{"id":592},"product_id":4,"quantity":1}
+{"id":495,"price":"","timestamp":"2024-05-01T08:00Z","user":{"id":593,"email":"u593@ex.com"},"product_id":88,"quantity":5}
+{"id":496,"price":"","timestamp":"12/25/2023 18:30:00","userId":594,"email":"u594@ex.com","product_id":12,"quantity":1}
+{"timestamp":1700000000,"user":{"id":595},"product_id":1,"quantity":1}
+{"id":null,"price":-15.0,"timestamp":"2024-01-01T00:00Z","userId":596,"email":"u596@ex.com","product_id":55,"quantity":2}
+{"id":499,"price":-50.0,"timestamp":"2024-06-15T14:00Z","user":{"id":597,"email":"u597@ex.com"},"product_id":20,"quantity":1,"_debug":"test"}
+{"id":500,"status":"incomplete"}
